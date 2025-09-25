@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+*.secret
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Data and models (generated artifacts - keep out of VCS)
+# project data
+data/**/*.db
+data/**/*.sqlite
+data/**/*.sqlite3
+data/**/*.csv
+# explicit known files
+data/cbr_cases.db
+data/test_aapl_data.csv
+
+# models
+models/**
+saved_models/
+
+# Cache & misc
+*.cache/
+.cache/
+**/.mypy_cache/
+**/.pytest_cache/
+
+# Node (if any)
+node_modules/
+
+# Build
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Plots/exports
+*.png
+*.pdf
+
+# Checkpoints
+checkpoints/
+
+# TensorFlow/Keras
+*.h5
+*.hdf5
+*.pb

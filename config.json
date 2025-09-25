@@ -1,0 +1,49 @@
+{
+  "data": {
+    "default_period": "1y",
+    "default_interval": "1d",
+    "data_directory": "data",
+    "max_data_points": 1000
+  },
+  "models": {
+    "arima": {
+      "auto_order": true,
+      "max_p": 5,
+      "max_d": 2,
+      "max_q": 5
+    },
+    "lstm": {
+      "sequence_length": 60,
+      "hidden_units": [50, 50],
+      "dropout_rate": 0.2,
+      "learning_rate": 0.001,
+      "epochs": 100,
+      "batch_size": 32
+    },
+    "hybrid": {
+      "combination_method": "weighted_average",
+      "confidence_threshold": 0.7
+    }
+  },
+  "cbr": {
+    "similarity_method": "combined",
+    "min_similarity_threshold": 0.6,
+    "max_similar_cases": 10,
+    "weights": {
+      "query_features": 0.4,
+      "technical_indicators": 0.3,
+      "market_conditions": 0.2,
+      "temporal_proximity": 0.1
+    }
+  },
+  "api": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "debug": true,
+    "cors_enabled": true
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  }
+}
